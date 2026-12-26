@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.4.1",
-  "releaseNotes": "Atualização com um botão no celular e no Watch. As autorizações e proteções do sistema continuam valendo.",
+  "versionName": "0.4.2",
+  "releaseNotes": "Demonstrações com movimento de ida e volta, pausa e meia velocidade. Fichas e registros preservados.",
   "mobile": {
-    "versionCode": 112,
-    "url": "https://github.com/rafaelbazzolini/app-pulse-fit/releases/download/v0.4.1/Pulse_Fit_Celular_0.4.1.apk",
-    "sha256": "991b8ddf4986b239366f66078b64e73353e75b33b446afef45042d77043b6411"
+    "versionCode": 114,
+    "url": "https://github.com/rafaelbazzolini/app-pulse-fit/releases/download/v0.4.2/Pulse_Fit_Celular_0.4.2.apk",
+    "sha256": "331f7c4fa942471982c71f0da37e8d76f72e7174204e5d9f3232417b5ed9569e"
   },
   "wear": {
-    "versionCode": 113,
-    "url": "https://github.com/rafaelbazzolini/app-pulse-fit/releases/download/v0.4.1/Pulse_Fit_Watch_0.4.1.apk",
-    "sha256": "fd50406904e0e5033b524bb4f1fb69aaa5a4c83c67d207da29dac3464e36d79c"
+    "versionCode": 115,
+    "url": "https://github.com/rafaelbazzolini/app-pulse-fit/releases/download/v0.4.2/Pulse_Fit_Watch_0.4.2.apk",
+    "sha256": "67407522dc53d26ca7f969e68e37190c0922926ad923a396cfcae3ef9180f42c"
   },
   "content": {
     "url": "https://raw.githubusercontent.com/rafaelbazzolini/app-pulse-fit/main/content/catalog.json",
