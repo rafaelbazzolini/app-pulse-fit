@@ -11,6 +11,7 @@ public final class DemoCatalog {
  }
  private final Map<String,Entry> entries=new LinkedHashMap<>();
  public DemoCatalog(String raw)throws JSONException{JSONObject root=new JSONObject(raw);if(root.getInt("schemaVersion")!=1)throw new JSONException("Formato de mídia inválido");JSONArray a=root.getJSONArray("entries");for(int i=0;i<a.length();i++){Entry entry=new Entry(a.getJSONObject(i));if(entries.put(entry.id,entry)!=null)throw new JSONException("Demonstração duplicada");}}
+ public static String cueFor(String media,String cue){String original="A demonstração usa o modelo com apoio nos antebraços. Se o seu aparelho usar alças, confirme a regulagem.";return media.equals("0047")&&cue.equals(original)?"":cue;}
  public Entry get(String id){return entries.get(id);}
  public Collection<Entry> entries(){return Collections.unmodifiableCollection(entries.values());}
 }
