@@ -27,4 +27,7 @@ jobs:
           path: |
             mobile/build/outputs/apk/release/*-unsigned.apk
             wear/build/outputs/apk/release/*-unsigned.apk
+            core/build/test-results/testDebugUnitTest/*.xml
+            mobile/build/reports/lint-results-debug.html
+            wear/build/reports/lint-results-debug.html
           retention-days: 7

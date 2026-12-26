@@ -2,8 +2,10 @@
 
 Aplicativo Android e Wear OS para treinos de hipertrofia, com fichas de três ou quatro dias, demonstrações offline, registro de séries/cargas e sincronização entre celular e relógio.
 
-## Versão 0.3.1 beta
+## Versão 0.4.0 beta
 
+- Planos próprios em **Meus treinos**, com editor, biblioteca, modelos por modalidade, circuitos, cronômetro e registros por repetições, tempo ou distância. Consulte [o guia de planos](MEUS-TREINOS.md).
+- O plano original continua ativo e protegido; editar exige criar uma cópia. Histórico, readaptação e sequência original são preservados. Salvar outro plano não o ativa.
 - Interface objetiva nos dois apps: sem slogans, com botões curtos e menos texto repetido. Orientações e ajuda ficam em diálogos sob demanda.
 - Visual esportivo em laranja vivo e azul escuro nos dois apps, incluindo o ícone.
 - Preferências → **Atualizações pelo GitHub** consulta `updates/latest.json` na branch `main`.
@@ -61,7 +63,7 @@ O workflow é fornecido, mas sua execução depende de acesso ao repositório e 
 
 Edite `content/catalog.json` na main. O workflow `Publish training data` atualiza o endereço e o hash do conteúdo no manifesto, mantendo os instaladores anteriores. Nos apps, consulte as atualizações e toque em **Atualizar fichas sem trocar o APK**.
 
-O formato atual aceita quatro fichas, até seis exercícios por ficha e até três séries por exercício. Reutilize os identificadores estáveis e as dezesseis demonstrações já embutidas. Novas mídias, mudanças de interface e novas funcionalidades ainda exigem uma versão do aplicativo. A validação do app rejeita conteúdo incompatível.
+O conteúdo original (schema 1) aceita quatro fichas, até seis exercícios por ficha e até três séries por exercício. Planos próprios (schema 2) têm limites independentes e não substituem a ficha original. Reutilize os identificadores estáveis e as dezesseis demonstrações já embutidas. Novas mídias, mudanças de interface e novas funcionalidades ainda exigem uma versão do aplicativo. A validação do app rejeita conteúdo incompatível.
 
 ## Dados e limites
 
