@@ -2,16 +2,16 @@
 
 Aplicativo Android e Wear OS para treinos de hipertrofia, com fichas de três ou quatro dias, demonstrações offline, registro de séries/cargas e sincronização entre celular e relógio.
 
-## Versão 0.2.0 beta
+## Versão 0.3.0 beta
 
-- Nome e ícone Pulse Fit aplicados nos dois apps.
+- Visual esportivo em laranja vivo e azul escuro nos dois apps, incluindo o ícone.
 - Preferências → **Atualizações pelo GitHub** consulta `updates/latest.json` na branch `main`.
 - Conteúdo de treino pode ser atualizado sem instalar outro APK. Fichas baixadas são validadas, armazenadas offline e sincronizadas pelo Wearable Data Layer.
 - Cada sessão nova fixa uma versão da ficha. Sessões antigas continuam usando a ficha original embutida; sessões em andamento e histórico não mudam quando o conteúdo é atualizado.
 - Para atualizar o aplicativo, o download confere SHA-256, identificador, versão, tipo de aparelho e certificado original. A instalação pede autorização do sistema.
-- No Watch, a instalação pelo próprio app pode não ser oferecida pelo fabricante. Nesse caso, baixe o APK do relógio pela tela de atualizações do celular e use o instalador via Wi-Fi. A atualização das fichas dispensa essa etapa.
+- No Watch, após confirmação dentro do Pulse Fit, a API nativa solicita a atualização do próprio pacote sem forçar uma tela extra do instalador. Exige autorização de instalação e condições do Android; políticas do fabricante ainda podem bloquear. Não depende do GeminiMan. Veja [o guia de atualização](ATUALIZACOES.md).
 
-Esta versão precisa ser instalada uma vez nos dois aparelhos para adicionar o mecanismo de atualização. Instale por cima, sem desinstalar a versão anterior. O identificador Android e o armazenamento foram preservados para manter os registros.
+A versão 0.3.0 precisa ser instalada uma vez no relógio pelo método atual para adicionar o novo mecanismo de atualização. Instale por cima, sem desinstalar a versão anterior. O identificador Android e o armazenamento foram preservados para manter os registros.
 
 ## Branches
 

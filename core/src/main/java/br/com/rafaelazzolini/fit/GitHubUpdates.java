@@ -1,6 +1,7 @@
 package br.com.rafaelazzolini.fit;
 import android.content.*;import android.content.pm.*;import android.os.Build;import org.json.*;import java.io.*;import java.net.*;import java.security.MessageDigest;import java.util.*;
 public final class GitHubUpdates {
+ public static String installedName(android.content.Context c){try{return c.getPackageManager().getPackageInfo(c.getPackageName(),0).versionName;}catch(Exception e){return "?";}}
  public static byte[] fetch(String original,int max)throws Exception{
   if(!UpdatePolicy.allowed(original))throw new IOException("Endereço de atualização não autorizado");String url=original;
   for(int hop=0;hop<6;hop++){
