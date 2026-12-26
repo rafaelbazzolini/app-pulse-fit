@@ -13,7 +13,7 @@
     "sha256": "6b4a204016403feb8109556783c84a4e5e5dba02d7efaebcc533237ce9780ddd"
   },
   "content": {
-    "url": "https://github.com/rafaelbazzolini/app-pulse-fit/releases/download/v0.2.0/catalog.json",
+    "url": "https://raw.githubusercontent.com/rafaelbazzolini/app-pulse-fit/main/content/catalog.json",
     "sha256": "637cbd1e6d5ee6dd163d9b9431e75fffc3064bafb8a3a2f1a81487314472524e"
   }
 }
