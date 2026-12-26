@@ -1,0 +1,8 @@
+plugins { id 'com.android.library' }
+android { namespace 'br.com.rafaelazzolini.fit'; compileSdk 35; buildToolsVersion "35.0.0"
+ defaultConfig { minSdk 26; testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner' }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+ sourceSets { test.resources.srcDir("src/main/assets") }
+ testOptions { unitTests.returnDefaultValues = true }
+}
+dependencies { api 'com.google.android.gms:play-services-wearable:19.0.0'; testImplementation 'junit:junit:4.13.2'; testImplementation 'org.json:json:20240303' }

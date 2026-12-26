@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "versionName": "0.2.0",
+  "releaseNotes": "Pulse Fit: consulte o histórico da release para ver as mudanças.",
+  "mobile": {
+    "versionCode": 104,
+    "url": "https://github.com/rafaelbazzolini/app-pulse-fit/releases/download/v0.2.0/Pulse_Fit_Celular_0.2.0.apk",
+    "sha256": "9eee161b117b35d8de57672b2525dbc99f20d48b8b801f3a9087d964075d011d"
+  },
+  "wear": {
+    "versionCode": 105,
+    "url": "https://github.com/rafaelbazzolini/app-pulse-fit/releases/download/v0.2.0/Pulse_Fit_Watch_0.2.0.apk",
+    "sha256": "6b4a204016403feb8109556783c84a4e5e5dba02d7efaebcc533237ce9780ddd"
+  },
+  "content": {
+    "url": "https://github.com/rafaelbazzolini/app-pulse-fit/releases/download/v0.2.0/catalog.json",
+    "sha256": "637cbd1e6d5ee6dd163d9b9431e75fffc3064bafb8a3a2f1a81487314472524e"
+  }
+}

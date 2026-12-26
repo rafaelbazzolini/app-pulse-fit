@@ -1,0 +1,14 @@
+package br.com.rafaelazzolini.fit;
+import org.json.*;import java.util.*;import java.nio.charset.StandardCharsets;import java.security.MessageDigest;
+public final class CatalogRules {
+ public static final int MAX_BYTES=24000;
+ private static final Set<String> MEDIA=new HashSet<>(Arrays.asList("0066","0096","0025","0018","0212","0206","0127","0142","0119","0279","0291","0084","0047","0223","0205","bridge"));
+ public static String hash(String raw){try{byte[] d=MessageDigest.getInstance("SHA-256").digest(raw.getBytes(StandardCharsets.UTF_8));StringBuilder b=new StringBuilder();for(byte n:d)b.append(String.format(java.util.Locale.US,"%02x",n&255));return b.toString();}catch(Exception e){throw new IllegalStateException(e);}}
+ public static void validate(String raw)throws JSONException{
+  if(raw.getBytes(StandardCharsets.UTF_8).length>MAX_BYTES)throw new JSONException("Ficha muito grande");
+  JSONObject j=new JSONObject(raw);JSONArray exercises=j.getJSONArray("exercises"),routines=j.getJSONArray("routines");if(exercises.length()<1||exercises.length()>32||routines.length()!=4)throw new JSONException("Formato de ficha incompatível");
+  Set<String> ids=new HashSet<>();for(int i=0;i<exercises.length();i++){JSONObject e=exercises.getJSONObject(i);String id=e.getString("id");if(!id.matches("[A-Za-z0-9_-]{1,32}")||!ids.add(id)||!MEDIA.contains(e.getString("media")))throw new JSONException("Exercício ou mídia inválida");field(e,"name",120);field(e,"group",120);field(e,"cue",600);int rest=e.getInt("rest");if(rest<30||rest>300)throw new JSONException("Descanso inválido");JSONArray steps=e.getJSONArray("steps");if(steps.length()<1||steps.length()>8)throw new JSONException("Instruções inválidas");for(int n=0;n<steps.length();n++)if(steps.getString(n).length()>600)throw new JSONException("Instrução muito longa");}
+  for(int i=0;i<4;i++){JSONObject r=routines.getJSONObject(i);field(r,"name",120);field(r,"subtitle",160);JSONArray entries=r.getJSONArray("exercises");if(entries.length()<1||entries.length()>6)throw new JSONException("A ficha deve ter até seis exercícios");Set<String> used=new HashSet<>();for(int n=0;n<entries.length();n++){JSONObject e=entries.getJSONObject(n);if(!ids.contains(e.getString("id"))||!used.add(e.getString("id")))throw new JSONException("Referência inválida");int sets=e.getInt("sets");if(sets<1||sets>3||!e.getString("reps").matches("[1-9][0-9]?–[1-9][0-9]?"))throw new JSONException("Séries ou repetições inválidas");String[] range=e.getString("reps").split("–");if(Integer.parseInt(range[0])>Integer.parseInt(range[1]))throw new JSONException("Faixa invertida");}}
+ }
+ private static void field(JSONObject j,String k,int max)throws JSONException{String s=j.getString(k);if(s.trim().isEmpty()||s.length()>max)throw new JSONException("Campo inválido: "+k);}
+}

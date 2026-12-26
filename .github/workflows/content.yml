@@ -1,0 +1,29 @@
+name: Publish training data
+on:
+  push:
+    branches: [main]
+    paths: ['content/catalog.json']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh content checksum without rebuilding APKs
+        env:
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import os,json,hashlib,pathlib
+          path=pathlib.Path('updates/latest.json')
+          data=json.loads(path.read_text())
+          content=pathlib.Path('content/catalog.json').read_bytes()
+          data['content']={'url':'https://raw.githubusercontent.com/'+os.environ['REPOSITORY']+'/main/content/catalog.json','sha256':hashlib.sha256(content).hexdigest()}
+          path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+          PY
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add updates/latest.json
+          git diff --cached --quiet || git commit -m 'Publish updated training data'
+          git push origin main

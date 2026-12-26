@@ -1,0 +1,16 @@
+.gradle/
+**/build/
+local.properties
+signing/
+.idea/
+
+dist/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.bundle
+*.zip
+
+/everkinetic-exercises.json
+/everkinetic-LICENSE.md

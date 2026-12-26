@@ -1,0 +1,19 @@
+plugins { id 'com.android.application' }
+def personalSigning = new Properties()
+def personalFile = rootProject.file('signing/local.properties')
+if (personalFile.exists()) personalFile.withInputStream { personalSigning.load(it) }
+def signingPath = System.getenv('PULSE_KEYSTORE_PATH') ?: 'signing/rafael-fit.jks'
+def signingStorePassword = System.getenv('PULSE_STORE_PASSWORD') ?: personalSigning.getProperty('storePassword', '')
+def signingAlias = System.getenv('PULSE_KEY_ALIAS') ?: personalSigning.getProperty('keyAlias', '')
+def signingKeyPassword = System.getenv('PULSE_KEY_PASSWORD') ?: personalSigning.getProperty('keyPassword', '')
+def hasPersonalKey = rootProject.file(signingPath).exists() && !signingStorePassword.isEmpty()
+
+android {
+ namespace 'br.com.rafaelazzolini.fit.wear'
+ compileSdk 35; buildToolsVersion "35.0.0"
+ defaultConfig { applicationId 'br.com.rafaelazzolini.fit'; minSdk 30; targetSdk 35; versionCode 105; versionName '0.2.0' }
+ signingConfigs { personal { storeFile rootProject.file(signingPath); storePassword signingStorePassword; keyAlias signingAlias; keyPassword signingKeyPassword } }
+ buildTypes { debug { if (hasPersonalKey) signingConfig signingConfigs.personal }; release { if (hasPersonalKey) signingConfig signingConfigs.personal; minifyEnabled false } }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies { implementation project(':core') }

@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<uses-permission android:name="android.permission.VIBRATE"/>
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+<application><activity android:name="br.com.rafaelazzolini.fit.UpdateActivity" android:exported="false" android:taskAffinity=""/><activity android:name="br.com.rafaelazzolini.fit.UpdateInstallActivity" android:exported="false" android:taskAffinity=""/><service android:name="br.com.rafaelazzolini.fit.SyncService" android:exported="true">
+<intent-filter><action android:name="com.google.android.gms.wearable.DATA_CHANGED"/><data android:scheme="wear" android:host="*" android:pathPrefix="/rafaelfit/v1/"/></intent-filter>
+</service></application></manifest>
