@@ -22,6 +22,8 @@ jobs:
           java-version: '17'
       - uses: gradle/actions/setup-gradle@v4
       - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
       - name: Load original signing key from encrypted secret
         env:
           KEYSTORE_BASE64: ${{ secrets.PULSE_KEYSTORE_BASE64 }}
