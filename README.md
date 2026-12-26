@@ -2,8 +2,9 @@
 
 Aplicativo Android e Wear OS para treinos de hipertrofia, com fichas de três ou quatro dias, demonstrações offline, registro de séries/cargas e sincronização entre celular e relógio.
 
-## Versão 0.3.0 beta
+## Versão 0.3.1 beta
 
+- Interface objetiva nos dois apps: sem slogans, com botões curtos e menos texto repetido. Orientações e ajuda ficam em diálogos sob demanda.
 - Visual esportivo em laranja vivo e azul escuro nos dois apps, incluindo o ícone.
 - Preferências → **Atualizações pelo GitHub** consulta `updates/latest.json` na branch `main`.
 - Conteúdo de treino pode ser atualizado sem instalar outro APK. Fichas baixadas são validadas, armazenadas offline e sincronizadas pelo Wearable Data Layer.

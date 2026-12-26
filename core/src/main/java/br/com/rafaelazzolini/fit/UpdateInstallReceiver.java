@@ -10,11 +10,11 @@ public final class UpdateInstallReceiver extends BroadcastReceiver {
   String message;
   if(result==PackageInstaller.STATUS_PENDING_USER_ACTION){
    confirmation=i.getParcelableExtra(Intent.EXTRA_INTENT);
-   message="O sistema exige uma confirmação adicional. Toque em Confirmar no sistema. Se o Watch não oferecer essa tela, ele bloqueou a autoatualização nesta configuração.";
+   message="Confirme a instalação no sistema.";
   }else{
    confirmation=null;
-   if(result==PackageInstaller.STATUS_SUCCESS){message="Atualização instalada. Seus treinos foram mantidos.";c.getSharedPreferences("pulse_updates",0).edit().remove("pending_version").apply();}
-   else {message="Atualização não instalada (código "+result+"). Verifique a autorização de instalação e o espaço disponível; tente novamente.";c.getSharedPreferences("pulse_updates",0).edit().remove("pending_version").apply();}
+   if(result==PackageInstaller.STATUS_SUCCESS){message="Atualização instalada.";c.getSharedPreferences("pulse_updates",0).edit().remove("pending_version").apply();}
+   else {message="Falha na instalação ("+result+"). Confira a permissão e o espaço livre.";c.getSharedPreferences("pulse_updates",0).edit().remove("pending_version").apply();}
   }
   c.getSharedPreferences("pulse_updates",0).edit().putString("status",message).apply();
   c.sendBroadcast(new Intent(CHANGED).setPackage(c.getPackageName()));
