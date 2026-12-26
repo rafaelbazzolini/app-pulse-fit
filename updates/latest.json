@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.3.0",
-  "releaseNotes": "Novo visual esportivo em laranja vivo. Autoatualização nativa no Watch, após autorização do sistema e confirmação no Pulse Fit. Consulte o guia para a configuração inicial.",
+  "versionName": "0.3.1",
+  "releaseNotes": "Interface mais objetiva: sem slogans, botões curtos e menos textos repetidos.",
   "mobile": {
-    "versionCode": 106,
-    "url": "https://github.com/rafaelbazzolini/app-pulse-fit/releases/download/v0.3.0/Pulse_Fit_Celular_0.3.0.apk",
-    "sha256": "839550ca380562c0d1d27f6c4e2450c48703caef99e4364c1f90b91add0421c3"
+    "versionCode": 108,
+    "url": "https://github.com/rafaelbazzolini/app-pulse-fit/releases/download/v0.3.1/Pulse_Fit_Celular_0.3.1.apk",
+    "sha256": "498e9a1c3d470ed43472d2f90774e32f6740112e6b3f3b70c4fe263ac517734a"
   },
   "wear": {
-    "versionCode": 107,
-    "url": "https://github.com/rafaelbazzolini/app-pulse-fit/releases/download/v0.3.0/Pulse_Fit_Watch_0.3.0.apk",
-    "sha256": "f32e9239a6c0a99487c77976fadb2d67815a1a0371a08b227ab421f29c4d27c7"
+    "versionCode": 109,
+    "url": "https://github.com/rafaelbazzolini/app-pulse-fit/releases/download/v0.3.1/Pulse_Fit_Watch_0.3.1.apk",
+    "sha256": "f33f53d0d36564363ce1cc32c659ca90320d6bbd2d738869a95a88862c631c8b"
   },
   "content": {
     "url": "https://raw.githubusercontent.com/rafaelbazzolini/app-pulse-fit/main/content/catalog.json",
