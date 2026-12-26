@@ -1,23 +1,32 @@
-# Atualizações do Pulse Fit
+# Atualizações do Pulse Fit — 0.4.1
 
-## Celular
-Em Ajustes → Atualizações pelo GitHub, consulte a publicação, baixe o APK e confirme a instalação pelo Android. Não desinstale: atualizar por cima mantém os registros.
+Abra **Ajustes → Atualizações → Verificar**. Quando houver uma versão nova, toque em **Atualizar**. O app baixa o APK, verifica SHA-256, pacote, variante e assinatura e solicita sua instalação. Não há botão separado de baixar/instalar nem uma segunda confirmação dentro do Pulse Fit. Seus treinos são mantidos ao instalar por cima.
 
-## Galaxy Watch Ultra
-A partir da versão 0.3.0, o Pulse Fit usa a API nativa de autoatualização do Android. No próprio relógio:
+O mesmo fluxo é usado no celular e no relógio. Quando as condições da API pública do Android permitem autoatualização, o Pulse Fit solicita instalação sem a confirmação extra do instalador. Se o sistema exigir confirmação, ela é aberta diretamente quando a tela de atualizações está em primeiro plano. Caso contrário, há um botão para retomá-la.
 
-1. Abra Atualizações pelo GitHub.
-2. Use Autorizar instalações e permita que o Pulse Fit solicite instalações, se o sistema oferecer essa tela. Essa configuração é necessária uma vez.
-3. Verifique atualizações, baixe a versão nova e toque em instalar. Confirme no Pulse Fit.
-4. O Android verifica as condições e instala. O aplicativo pode fechar; reabra e confira a versão instalada.
+## Autorizações do sistema
 
-A versão 0.2.0 ainda não contém esse mecanismo. A instalação inicial da 0.3.0 no relógio precisa ser feita pelo método que já funciona no seu aparelho. Isso não exige desinstalar a versão antiga.
+O botão **Atualizar** não concede permissões ao aplicativo. Se o Android ainda exigir autorização de instalação para o Pulse Fit, o app abre a tela nativa correspondente. Após o usuário autorizar e voltar, a instalação é retomada, sem outro toque em instalar. Essa retomada só vale para uma solicitação recente, feita pelo usuário, com um APK baixado e válido; abrir o app com um arquivo em cache não autoriza uma instalação.
 
-A instalação permanece sujeita à autorização de fontes desconhecidas, às políticas da Samsung e à compatibilidade da versão do Android. Algumas versões do Wear OS não oferecem a tela dessa autorização ou a confirmação extra. Nessa configuração, o app informa o bloqueio: não há promessa de instalação irrestrita em todo firmware. Se a tela da permissão estiver ausente, uma autorização inicial via ADB poderá ser necessária. Não há cliente ADB nem dependência do GeminiMan dentro do Pulse Fit.
+Alguns firmwares do Wear OS não oferecem essa tela. Políticas do sistema, o Bloqueador Automático da Samsung ou a proteção de propriedade de atualização também podem impedir a operação. O Pulse Fit informa o bloqueio; não desativa nem contorna essas proteções. Portanto, a distribuição por APK não garante atualizar com todas essas restrições ativas. A Samsung documenta que o Bloqueador Automático pode bloquear inclusive atualizações de apps instalados fora das lojas autorizadas.
 
-A implementação foi compilada e verificada por testes automatizados. O fluxo de autoatualização ainda precisa ser validado fisicamente no Galaxy Watch Ultra do usuário, incluindo a permissão inicial e uma atualização subsequente.
+O caminho de distribuição pelas lojas autorizadas usa as regras de atualização da própria loja. Para um app de celular e Wear OS, isso exige preparar e publicar a distribuição correspondente, com a conta e os requisitos da loja; não é um recurso que um botão dentro de um APK libera sozinho.
 
-## Integridade e dados
-Os downloads são limitados ao repositório configurado, têm SHA-256 verificado e exigem o mesmo pacote, a mesma assinatura e a versão esperada. A variante de relógio também é conferida. As fichas podem ser atualizadas separadamente; sessões iniciadas mantêm sua ficha original.
+## Comparação com Vitra Radio
 
-Referência da API: https://developer.android.com/reference/android/content/pm/PackageInstaller.SessionParams#setRequireUserAction(int)
+O atualizador **Atualizar e reiniciar** do Vitra Radio é implementado no cliente nativo de **macOS**. Ele valida um ZIP e usa um auxiliar para trocar o bundle `.app` e reabri-lo, em um diretório onde o usuário tem permissão de escrita. Esse mecanismo não substitui o instalador de pacotes do Android. A edição compartilhada do Vitra documenta um fluxo diferente.
+
+Código comparado: https://github.com/rafaelbazzolini/vitra-radio/blob/main/Sources/VitraRadio/UpdateInstaller.swift
+Documentação: https://github.com/rafaelbazzolini/vitra-radio/blob/main/docs/RELEASING.md
+
+## Primeira atualização e testes
+
+A versão já instalada usa seu próprio atualizador antigo para chegar à 0.4.1. O novo fluxo fica disponível depois de instalar esta versão. Não desinstale o aplicativo.
+
+Os instaladores preservam o identificador e a assinatura originais. Downloads conferidos podem ser retomados após recriar a tela; arquivos alterados são rejeitados e podem ser baixados novamente. A validação automatizada e a compilação não substituem um teste físico em cada firmware de celular/relógio.
+
+As fichas continuam podendo ser atualizadas separadamente do APK; planos próprios e sessões iniciadas mantêm suas versões. A implementação não modifica o plano original nem o histórico.
+
+Referências oficiais:
+- https://developer.android.com/reference/android/content/pm/PackageInstaller.SessionParams#setRequireUserAction(int)
+- https://www.samsung.com/uk/support/mobile-devices/protect-your-galaxy-device-with-the-new-auto-blocker-feature/

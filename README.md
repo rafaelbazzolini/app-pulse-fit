@@ -2,8 +2,9 @@
 
 Aplicativo Android e Wear OS para treinos de hipertrofia, com fichas de três ou quatro dias, demonstrações offline, registro de séries/cargas e sincronização entre celular e relógio.
 
-## Versão 0.4.0 beta
+## Versão 0.4.1 beta
 
+- Atualização com um botão: baixar, verificar e solicitar instalação no celular e no Watch. Usa a API pública de autoatualização quando autorizada; as exigências e bloqueios do sistema continuam valendo. Veja [o guia de atualizações](ATUALIZACOES.md).
 - Planos próprios em **Meus treinos**, com editor, biblioteca, modelos por modalidade, circuitos, cronômetro e registros por repetições, tempo ou distância. Consulte [o guia de planos](MEUS-TREINOS.md).
 - O plano original continua ativo e protegido; editar exige criar uma cópia. Histórico, readaptação e sequência original são preservados. Salvar outro plano não o ativa.
 - Interface objetiva nos dois apps: sem slogans, com botões curtos e menos texto repetido. Orientações e ajuda ficam em diálogos sob demanda.

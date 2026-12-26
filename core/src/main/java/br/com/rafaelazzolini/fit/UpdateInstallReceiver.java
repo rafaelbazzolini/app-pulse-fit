@@ -14,7 +14,7 @@ public final class UpdateInstallReceiver extends BroadcastReceiver {
   }else{
    confirmation=null;
    if(result==PackageInstaller.STATUS_SUCCESS){message="Atualização instalada.";c.getSharedPreferences("pulse_updates",0).edit().remove("pending_version").apply();}
-   else {message="Falha na instalação ("+result+"). Confira a permissão e o espaço livre.";c.getSharedPreferences("pulse_updates",0).edit().remove("pending_version").apply();}
+   else {message=result==PackageInstaller.STATUS_FAILURE_BLOCKED?"Atualização bloqueada pelo sistema. Consulte Ajuda.":"Falha na instalação ("+result+"). Tente novamente.";c.getSharedPreferences("pulse_updates",0).edit().remove("pending_version").apply();}
   }
   c.getSharedPreferences("pulse_updates",0).edit().putString("status",message).apply();
   c.sendBroadcast(new Intent(CHANGED).setPackage(c.getPackageName()));
