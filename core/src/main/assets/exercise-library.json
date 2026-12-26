@@ -1,0 +1,420 @@
+[
+  {
+    "id": "squat",
+    "name": "Agachamento livre",
+    "group": "Pernas",
+    "media": "",
+    "steps": [
+      "Mantenha os pés apoiados e os joelhos na direção dos pés. Use amplitude confortável."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "goblet",
+    "name": "Agachamento goblet",
+    "group": "Pernas",
+    "media": "",
+    "steps": [
+      "Segure o halter junto ao peito e agache com controle."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "lunge",
+    "name": "Avanço",
+    "group": "Pernas",
+    "media": "",
+    "steps": [
+      "Dê um passo e flexione os joelhos com controle. Alterne as pernas."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "deadlift",
+    "name": "Levantamento terra",
+    "group": "Posterior",
+    "media": "",
+    "steps": [
+      "Aprenda a técnica com orientação presencial antes de adicionar carga."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "rdl",
+    "name": "Terra romeno",
+    "group": "Posterior",
+    "media": "",
+    "steps": [
+      "Leve o quadril para trás, mantendo a carga próxima ao corpo."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "bench",
+    "name": "Supino com barra",
+    "group": "Peito",
+    "media": "",
+    "steps": [
+      "Use suportes de segurança e confirme a técnica antes de aumentar a carga."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "dbbench",
+    "name": "Supino com halteres",
+    "group": "Peito",
+    "media": "",
+    "steps": [
+      "Apoie os pés e conduza os halteres com controle."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "pushup",
+    "name": "Flexão de braços",
+    "group": "Peito",
+    "media": "",
+    "steps": [
+      "Mantenha o tronco alinhado e ajuste a inclinação à sua capacidade."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "pullup",
+    "name": "Barra fixa",
+    "group": "Costas",
+    "media": "",
+    "steps": [
+      "Evite balanço. Use assistência se necessário."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "dbrow",
+    "name": "Remada unilateral",
+    "group": "Costas",
+    "media": "",
+    "steps": [
+      "Apoie o corpo e leve o cotovelo para trás sem girar o tronco."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "ohpress",
+    "name": "Desenvolvimento com halteres",
+    "group": "Ombros",
+    "media": "",
+    "steps": [
+      "Use amplitude confortável, sem compensar com a lombar."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "facepull",
+    "name": "Face pull",
+    "group": "Ombros",
+    "media": "",
+    "steps": [
+      "Puxe a corda em direção ao rosto, com controle e carga leve."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "hammer",
+    "name": "Rosca martelo",
+    "group": "Bíceps",
+    "media": "",
+    "steps": [
+      "Mantenha os cotovelos junto ao tronco e as palmas voltadas para dentro."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "overheadtri",
+    "name": "Tríceps acima da cabeça",
+    "group": "Tríceps",
+    "media": "",
+    "steps": [
+      "Use amplitude confortável e mantenha os cotovelos estáveis."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "hipthrust",
+    "name": "Elevação pélvica no banco",
+    "group": "Glúteos",
+    "media": "",
+    "steps": [
+      "Apoie a parte superior das costas em um banco firme, sem hiperestender a lombar."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "abductor",
+    "name": "Cadeira abdutora",
+    "group": "Glúteos",
+    "media": "",
+    "steps": [
+      "Ajuste o aparelho e abra as pernas com controle."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "adductor",
+    "name": "Cadeira adutora",
+    "group": "Pernas",
+    "media": "",
+    "steps": [
+      "Ajuste o aparelho e feche as pernas com controle."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "plank",
+    "name": "Prancha",
+    "group": "Core",
+    "media": "",
+    "steps": [
+      "Mantenha o tronco alinhado e continue respirando."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "sideplank",
+    "name": "Prancha lateral",
+    "group": "Core",
+    "media": "",
+    "steps": [
+      "Apoie o antebraço e mantenha o tronco alinhado. Adapte o apoio dos joelhos."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "deadbug",
+    "name": "Dead bug",
+    "group": "Core",
+    "media": "",
+    "steps": [
+      "Mova os membros com controle, sem arquear a lombar."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "birdDog",
+    "name": "Bird dog",
+    "group": "Core",
+    "media": "",
+    "steps": [
+      "Em quatro apoios, estenda braço e perna opostos sem girar o tronco."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "walk",
+    "name": "Caminhada",
+    "group": "Cardio",
+    "media": "",
+    "steps": [
+      "Ajuste o ritmo à sua capacidade e reduza gradualmente ao terminar."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "run",
+    "name": "Corrida",
+    "group": "Cardio",
+    "media": "",
+    "steps": [
+      "Use ritmo confortável e registre tempo ou distância."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "bike",
+    "name": "Bicicleta ergométrica",
+    "group": "Cardio",
+    "media": "",
+    "steps": [
+      "Ajuste banco e apoios antes de iniciar."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "elliptical",
+    "name": "Elíptico",
+    "group": "Cardio",
+    "media": "",
+    "steps": [
+      "Segure os apoios e ajuste a resistência gradualmente."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "rowing",
+    "name": "Remo ergométrico",
+    "group": "Cardio",
+    "media": "",
+    "steps": [
+      "Aprenda a sequência de pernas, tronco e braços antes de aumentar o ritmo."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "stairs",
+    "name": "Escada ergométrica",
+    "group": "Cardio",
+    "media": "",
+    "steps": [
+      "Use os apoios para equilíbrio e comece em ritmo confortável."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "jumprope",
+    "name": "Pular corda",
+    "group": "Cardio",
+    "media": "",
+    "steps": [
+      "Use espaço livre e adapte o impacto à sua capacidade."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "jacks",
+    "name": "Polichinelo",
+    "group": "Funcional",
+    "media": "",
+    "steps": [
+      "Use espaço livre. A versão sem salto reduz o impacto."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "stepup",
+    "name": "Subida no step",
+    "group": "Funcional",
+    "media": "",
+    "steps": [
+      "Use plataforma firme e altura compatível com sua capacidade."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "carry",
+    "name": "Caminhada com pesos",
+    "group": "Funcional",
+    "media": "",
+    "steps": [
+      "Caminhe com controle, coluna confortável e cargas equilibradas."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "mountain",
+    "name": "Escalador",
+    "group": "Funcional",
+    "media": "",
+    "steps": [
+      "Alterne as pernas sem perder o alinhamento do tronco. Ajuste a velocidade."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "catcow",
+    "name": "Mobilidade de coluna em quatro apoios",
+    "group": "Mobilidade",
+    "media": "",
+    "steps": [
+      "Alterne suavemente as posições, sem forçar a amplitude."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "ankle",
+    "name": "Mobilidade de tornozelo",
+    "group": "Mobilidade",
+    "media": "",
+    "steps": [
+      "Leve o joelho à frente sem tirar o calcanhar do chão."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "thoracic",
+    "name": "Rotação torácica",
+    "group": "Mobilidade",
+    "media": "",
+    "steps": [
+      "Gire o tronco com controle e amplitude confortável."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "hipstretch",
+    "name": "Alongamento de flexores do quadril",
+    "group": "Mobilidade",
+    "media": "",
+    "steps": [
+      "Use apoio estável e não force a lombar."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "hamstretch",
+    "name": "Alongamento de posterior",
+    "group": "Mobilidade",
+    "media": "",
+    "steps": [
+      "Incline suavemente o tronco, sem forçar dor ou amplitude."
+    ],
+    "cue": "",
+    "rest": 60
+  },
+  {
+    "id": "cheststretch",
+    "name": "Alongamento de peitoral",
+    "group": "Mobilidade",
+    "media": "",
+    "steps": [
+      "Use apoio estável e avance suavemente sem forçar o ombro."
+    ],
+    "cue": "",
+    "rest": 60
+  }
+]

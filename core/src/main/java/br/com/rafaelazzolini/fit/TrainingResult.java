@@ -1,0 +1,12 @@
+package br.com.rafaelazzolini.fit;
+import org.json.*;
+/** Unified view of legacy repetitions and schema-2 time/distance results. */
+public final class TrainingResult {
+ public final String mode,notes;public final double kg,distance,rpe;public final int reps,seconds;public final boolean done;
+ public TrainingResult(String mode,double kg,int reps,int seconds,double distance,double rpe,String notes,boolean done){this.mode=mode;this.kg=kg;this.reps=reps;this.seconds=seconds;this.distance=distance;this.rpe=rpe;this.notes=notes;this.done=done;}
+ public static TrainingResult parse(String raw)throws JSONException{JSONObject j=new JSONObject(raw);String mode=j.getString("mode");double kg=j.getDouble("kg"),distance=j.getDouble("distance"),rpe=j.getDouble("rpe");int reps=j.getInt("reps"),seconds=j.getInt("seconds");String notes=j.getString("notes");boolean done=j.getBoolean("done");if(!Double.isFinite(kg)||kg<0||kg>1500||!Double.isFinite(distance)||distance<0||distance>1000000||!Double.isFinite(rpe)||rpe<0||rpe>10||reps<0||reps>999||seconds<0||seconds>86400||notes.length()>600||!(mode.equals("reps")||mode.equals("time")||mode.equals("distance"))||(mode.equals("reps")&&reps<1)||(mode.equals("time")&&seconds<1)||(mode.equals("distance")&&distance<=0))throw new JSONException("Resultado inválido");return new TrainingResult(mode,kg,reps,seconds,distance,rpe,notes,done);}
+ public String json(boolean marked){try{return new JSONObject().put("mode",mode).put("kg",kg).put("reps",reps).put("seconds",seconds).put("distance",distance).put("rpe",rpe).put("notes",notes).put("done",marked).toString();}catch(JSONException e){throw new IllegalArgumentException(e);}}
+ public static TrainingResult latest(Ledger l,String sid,String key){Ledger.Event old=l.latest(sid,"set",key),fresh=l.latest(sid,"result",key);try{if(fresh!=null&&(old==null||Ledger.compare(fresh,old)>0))return parse(fresh.value);if(old!=null){String[] a=old.value.split(";");return new TrainingResult("reps",Double.parseDouble(a[0]),Integer.parseInt(a[1]),0,0,0,"",a[2].equals("1"));}}catch(Exception ignored){}return null;}
+ public String summary(){String main=mode.equals("reps")?(number(kg)+" kg × "+reps):mode.equals("time")?(seconds+" s"):(number(distance)+" m"+(seconds>0?" · "+seconds+" s":""));if(!mode.equals("reps")&&kg>0)main+=" · "+number(kg)+" kg";if(mode.equals("time")&&distance>0)main+=" · "+number(distance)+" m";return main+(rpe>0?" · RPE "+number(rpe):"");}
+ public static String number(double d){return java.math.BigDecimal.valueOf(d).stripTrailingZeros().toPlainString();}
+}
