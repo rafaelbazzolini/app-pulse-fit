@@ -11,7 +11,7 @@ public final class EventRules {
   UUID.fromString(e.session);switch(e.type){
    case "scope":return e.key.isEmpty()&&(e.value.equals(ProgramSelection.ORIGINAL)||ProgramRules.id(e.value));
    case "plan":return e.key.isEmpty()&&e.value.matches("[a-f0-9]{64}");
-   case "start":return e.key.matches("[0-9]|1[01]")&&(e.value.equals("adapt")||e.value.equals("full"));
+   case "start":return e.key.matches("[0-9]|1[01]")&&(e.value.equals("adapt")||e.value.equals("full")||e.value.equals("custom"));
    case "timer":if(!e.key.matches("[0-9]|[12][0-9]"))return false;WorkoutTimer.parse(e.value);return true;
    case "result":if(!e.key.matches("(?:[0-9]|[12][0-9]):(?:[0-9]|1[0-9])"))return false;TrainingResult.parse(e.value);return true;
    case "set":String[] a=e.value.split(";");if(!e.key.matches("[0-5]:[0-2]")||a.length!=3)return false;double kg=Double.parseDouble(a[0]);int reps=Integer.parseInt(a[1]);return Double.isFinite(kg)&&kg>=0&&kg<=1500&&reps>=1&&reps<=200&&(a[2].equals("0")||a[2].equals("1"));

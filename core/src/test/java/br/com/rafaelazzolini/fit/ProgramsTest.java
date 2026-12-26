@@ -21,4 +21,6 @@ public class ProgramsTest {
 
  @Test public void editingRecordedTimeKeepsItInsteadOfUsingCurrentStopwatch(){TrainingResult saved=new TrainingResult("time",0,0,90,0,0,"",true);assertEquals(90,TrainingResult.secondsForEdit(saved,null,400,30));assertEquals(400,TrainingResult.secondsForEdit(null,saved,400,30));assertEquals(90,TrainingResult.secondsForEdit(null,saved,0,30));}
 
+ @Test public void customStartBeforeMetadataCannotMasqueradeAsOriginalSession(){Ledger l=new Ledger();l.merge(event(S,"start","0","custom",1));l.merge(event(S,"finish","","",2));assertFalse(CatalogSelection.canUseBundled(l,S));assertEquals("pending",ProgramSelection.session(l,S));assertEquals(0,l.nextWorkout());l.merge(event(S,"scope","",P,3));assertEquals(P,ProgramSelection.session(l,S));assertEquals(1,ProgramSelection.next(l,P,3));assertEquals(0,l.nextWorkout());assertTrue(EventRules.valid(event(S,"start","0","custom",4)));}
+
 }
