@@ -15,7 +15,7 @@ public final class Ledger {
  public synchronized boolean finished(String sid){return latest(sid,"finish",null)!=null;}
  public synchronized boolean cancelled(String sid){return latest(sid,"cancel",null)!=null;}
  public synchronized Event active(){for(Event e:starts())if(!finished(e.session)&&!cancelled(e.session))return e;return null;}
- public synchronized int nextWorkout(){Event finish=latestFinish();if(finish==null)return 0;Event start=latest(finish.session,"start",null);return start==null?0:(Integer.parseInt(start.key)+1)%4;}
+ public synchronized int nextWorkout(){return ProgramSelection.next(this,ProgramSelection.ORIGINAL,4);}
  public synchronized Event latestFinish(){Event best=null;for(Event e:events.values())if(e.type.equals("finish")&&(best==null||compare(e,best)>0))best=e;return best;}
  public synchronized int finishedCount(){Set<String>s=new HashSet<>();for(Event e:events.values())if(e.type.equals("finish"))s.add(e.session);return s.size();}
  public synchronized long maxClock(){long m=0;for(Event e:events.values())m=Math.max(m,e.clock);return m;}

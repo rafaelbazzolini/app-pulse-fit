@@ -5,7 +5,7 @@ public final class ProgramRules {
  public static final int MAX_ROUTINES=12,MAX_EXERCISES=30,MAX_SETS=20;
  private ProgramRules(){}
  public static boolean id(String value){try{return UUID.fromString(value).toString().equals(value);}catch(Exception e){return false;}}
- public static void field(JSONObject j,String key,int max,boolean required)throws JSONException{String s=j.optString(key,"");if((required&&s.trim().isEmpty())||s.length()>max)throw new JSONException("Campo inválido: "+key);}
+ public static void field(JSONObject j,String key,int max,boolean required)throws JSONException{if(j.has(key)&&!(j.get(key) instanceof String))throw new JSONException("Campo inválido: "+key);String s=j.optString(key,"");if((required&&s.trim().isEmpty())||s.length()>max)throw new JSONException("Campo inválido: "+key);}
  public static void validate(JSONObject j)throws JSONException{
   if(!id(j.getString("programId")))throw new JSONException("Plano inválido");field(j,"programName",80,true);field(j,"category",40,true);int days=j.getInt("days");if(days<1||days>7)throw new JSONException("Escolha de 1 a 7 dias");
   JSONArray all=j.getJSONArray("exercises"),routines=j.getJSONArray("routines");if(all.length()<1||all.length()>128||routines.length()<1||routines.length()>MAX_ROUTINES)throw new JSONException("Limite de fichas ou exercícios excedido");
