@@ -30,7 +30,7 @@ Exercícios com o mesmo nome de bloco formam um circuito: após registrar uma s�
 
 ## Organização e transferência
 
-Planos próprios podem ser duplicados, exportados/importados como JSON e arquivados/restaurados. O plano ativo ou de uma sessão aberta não pode ser arquivado. Arquivar mantém o histórico.
+Planos próprios podem ser duplicados e arquivados/restaurados. A importação/exportação como JSON é feita no celular; as fichas salvas sincronizam com o relógio. O plano ativo ou de uma sessão aberta não pode ser arquivado. Arquivar mantém o histórico.
 
 Rascunhos são salvos localmente durante a edição e podem ser retomados. Não são sincronizados antes de salvar o plano. Importar uma ficha cria um novo identificador e não substitui uma existente. Backups completos incluem planos, versões e registros novos, além dos antigos.
 
