@@ -2,8 +2,9 @@
 
 Aplicativo Android e Wear OS para treinos de hipertrofia, com fichas de três ou quatro dias, demonstrações offline, registro de séries/cargas e sincronização entre celular e relógio.
 
-## Versão 0.4.1 beta
+## Versão 0.4.2 beta
 
+- 16 animações com posições intermediárias de ida e volta, offline, com pausa e meia velocidade. As duas variações de apoio/máquina são sinalizadas, preservando a ficha original. Veja [as demonstrações](DEMONSTRACOES.md).
 - Atualização com um botão: baixar, verificar e solicitar instalação no celular e no Watch. Usa a API pública de autoatualização quando autorizada; as exigências e bloqueios do sistema continuam valendo. Veja [o guia de atualizações](ATUALIZACOES.md).
 - Planos próprios em **Meus treinos**, com editor, biblioteca, modelos por modalidade, circuitos, cronômetro e registros por repetições, tempo ou distância. Consulte [o guia de planos](MEUS-TREINOS.md).
 - O plano original continua ativo e protegido; editar exige criar uma cópia. Histórico, readaptação e sequência original são preservados. Salvar outro plano não o ativa.
@@ -76,4 +77,4 @@ Instalação real, encaixe da interface no relógio e entrega por Bluetooth/Wi-F
 
 ## Mídias
 
-Ilustrações: Everkinetic / Greg Priday, CC BY-SA 4.0, exceto ponte no solo (Everkinetic, CC BY-SA 3.0). Os GIFs alternam duas poses e não representam trajetória ou velocidade contínuas. Fontes, licenças e modificações estão em `core/src/main/assets/media-credits.json` e no app. O ícone Pulse Fit foi criado para este projeto. Nenhum material do Hevy é usado.
+Animações: Open Exercises Dataset / Laurent Wu, CC BY 4.0. Referências de postura: Everkinetic / Greg Priday, CC BY-SA 4.0. Fontes, licenças e correspondência de variações estão em `media-credits.json`, `demo-index.json` e no app. O build baixa os GIFs do commit fixado e confere seus hashes antes de empacotar; eles funcionam offline no APK. Os exercícios cadastrados sem mídia continuam com instruções em texto. O ícone Pulse Fit foi criado para este projeto. Nenhum material do Hevy é usado.

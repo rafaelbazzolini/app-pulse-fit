@@ -1,126 +1,150 @@
 [
   {
-    "asset": "0066.gif",
-    "author": "Everkinetic / Greg Priday",
-    "source": "https://github.com/everkinetic/data",
-    "files": [
-      "dist/png/0066-relaxation.png",
-      "dist/png/0066-tension.png"
-    ],
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
+    "asset": "demos/0066.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/machine-chest-press.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
   },
   {
-    "asset": "0096.gif",
-    "author": "Everkinetic / Greg Priday",
-    "source": "https://github.com/everkinetic/data",
-    "files": [
-      "dist/png/0096-relaxation.png",
-      "dist/png/0096-tension.png"
-    ],
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
+    "asset": "demos/0096.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/neutral-grip-lat-pulldown.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
   },
   {
-    "asset": "0025.gif",
-    "author": "Everkinetic / Greg Priday",
-    "source": "https://github.com/everkinetic/data",
-    "files": [
-      "dist/png/0025-relaxation.png",
-      "dist/png/0025-tension.png"
-    ],
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
+    "asset": "demos/0025.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/cable-seated-row.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
   },
   {
-    "asset": "0018.gif",
-    "author": "Everkinetic / Greg Priday",
-    "source": "https://github.com/everkinetic/data",
-    "files": [
-      "dist/png/0018-relaxation.png",
-      "dist/png/0018-tension.png"
-    ],
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
+    "asset": "demos/0018.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/dumbbell-lateral-raise.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
   },
   {
-    "asset": "0212.gif",
-    "author": "Everkinetic / Greg Priday",
-    "source": "https://github.com/everkinetic/data",
-    "files": [
-      "dist/png/0212-relaxation.png",
-      "dist/png/0212-tension.png"
-    ],
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
+    "asset": "demos/0212.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/cable-curl.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
   },
   {
-    "asset": "0206.gif",
-    "author": "Everkinetic / Greg Priday",
-    "source": "https://github.com/everkinetic/data",
-    "files": [
-      "dist/png/0206-relaxation.png",
-      "dist/png/0206-tension.png"
-    ],
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
+    "asset": "demos/0206.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/cable-rope-triceps-pushdown.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
   },
   {
-    "asset": "0127.gif",
-    "author": "Everkinetic / Greg Priday",
-    "source": "https://github.com/everkinetic/data",
-    "files": [
-      "dist/png/0127-relaxation.png",
-      "dist/png/0127-tension.png"
-    ],
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
+    "asset": "demos/0127.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/leg-press.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
   },
   {
-    "asset": "0142.gif",
-    "author": "Everkinetic / Greg Priday",
-    "source": "https://github.com/everkinetic/data",
-    "files": [
-      "dist/png/0142-relaxation.png",
-      "dist/png/0142-tension.png"
-    ],
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
+    "asset": "demos/0142.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/leg-extension.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
   },
   {
-    "asset": "0119.gif",
-    "author": "Everkinetic / Greg Priday",
-    "source": "https://github.com/everkinetic/data",
-    "files": [
-      "dist/png/0119-relaxation.png",
-      "dist/png/0119-tension.png"
-    ],
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
+    "asset": "demos/0119.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/seated-leg-curl.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
   },
   {
-    "asset": "0279.gif",
-    "author": "Everkinetic / Greg Priday",
-    "source": "https://github.com/everkinetic/data",
-    "files": [
-      "dist/png/0279-relaxation.png",
-      "dist/png/0279-tension.png"
-    ],
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
+    "asset": "demos/0279.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/seated-calf-raise.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
   },
   {
-    "asset": "0291.gif",
+    "asset": "demos/0291.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/crunch.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": "Variação ilustrada: pés no chão. Sua ficha usa panturrilhas apoiadas no banco."
+  },
+  {
+    "asset": "demos/0084.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/machine-incline-chest-press.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
+  },
+  {
+    "asset": "demos/0047.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/pec-deck-fly.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": "Variação ilustrada: máquina com alças. Sua ficha descreve apoio nos antebraços."
+  },
+  {
+    "asset": "demos/0223.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/dumbbell-alternating-curl.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
+  },
+  {
+    "asset": "demos/0205.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/cable-triceps-pushdown.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
+  },
+  {
+    "asset": "demos/bridge.gif",
+    "author": "Laurent Wu / Open Exercises Dataset",
+    "source": "https://github.com/laurentwu/open-exercises-dataset/blob/02e4fd1a676455a4a7624d8d2d96cb8e2fd59e70/media/glute-bridge.gif",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Arquivo GIF original sem edição visual; animação com posições intermediárias.",
+    "variationNote": ""
+  },
+  {
+    "asset": "references/0291.gif",
     "author": "Everkinetic / Greg Priday",
     "source": "https://github.com/everkinetic/data",
     "files": [
@@ -132,19 +156,7 @@
     "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
   },
   {
-    "asset": "0084.gif",
-    "author": "Everkinetic / Greg Priday",
-    "source": "https://github.com/everkinetic/data",
-    "files": [
-      "src/images-ai/0084-F.ai.png",
-      "src/images-ai/0084-S.ai.png"
-    ],
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
-  },
-  {
-    "asset": "0047.gif",
+    "asset": "references/0047.gif",
     "author": "Everkinetic / Greg Priday",
     "source": "https://github.com/everkinetic/data",
     "files": [
@@ -153,38 +165,6 @@
     ],
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
-  },
-  {
-    "asset": "0223.gif",
-    "author": "Everkinetic / Greg Priday",
-    "source": "https://github.com/everkinetic/data",
-    "files": [
-      "dist/png/0223-relaxation.png",
-      "dist/png/0223-tension.png"
-    ],
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
-  },
-  {
-    "asset": "0205.gif",
-    "author": "Everkinetic / Greg Priday",
-    "source": "https://github.com/everkinetic/data",
-    "files": [
-      "dist/png/0205-relaxation.png",
-      "dist/png/0205-tension.png"
-    ],
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-    "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
-  },
-  {
-    "asset": "bridge.gif",
-    "author": "Everkinetic",
-    "source": "https://commons.wikimedia.org/wiki/File:Bridge-1.png ; https://commons.wikimedia.org/wiki/File:Bridge-2.png",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
     "changes": "Quadros redimensionados em fundo branco e reunidos em GIF de duas poses."
   }
 ]

@@ -6,7 +6,7 @@ Na tela inicial, abra **Meus treinos → Novo plano**. Escolha uma ficha vazia o
 
 Defina nome, modalidade e frequência de 1 a 7 dias por semana. Cada plano pode ter de 1 a 12 fichas, com até 30 exercícios por ficha e de 1 a 20 séries por exercício. A frequência é uma preferência; o app não impede treinos em outros dias nem envia lembretes de agenda.
 
-No editor de uma ficha, adicione exercícios pela busca de nome/grupo ou crie um exercício com suas próprias instruções. Há mais de 50 exercícios na biblioteca. As 16 demonstrações originais continuam disponíveis; exercícios novos sem mídia mostram as instruções textuais e informam que não há demonstração.
+No editor de uma ficha, adicione exercícios pela busca de nome/grupo ou crie um exercício com suas próprias instruções. Há mais de 50 exercícios na biblioteca. Os 16 exercícios do plano original têm animações com posições intermediárias, pausa e meia velocidade; duas variações de máquina/apoio são sinalizadas e preservam a referência da ficha. Exercícios novos sem mídia mostram as instruções textuais e informam que não há demonstração.
 
 Para cada exercício, configure séries, carga inicial, meta por repetições (12 ou 8–12), tempo em segundos ou distância em metros, descanso de 0 a 1800 segundos, observações e bloco/circuito. Itens e fichas podem ser reordenados ou removidos. Nome e descrição das fichas ficam em **Opções da ficha**.
 

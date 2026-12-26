@@ -11,7 +11,7 @@ def hasPersonalKey = rootProject.file(signingPath).exists() && !signingStorePass
 android {
  namespace 'br.com.rafaelazzolini.fit.mobile'
  compileSdk 35; buildToolsVersion "35.0.0"
- defaultConfig { applicationId 'br.com.rafaelazzolini.fit'; minSdk 26; targetSdk 35; versionCode 112; versionName '0.4.1' }
+ defaultConfig { applicationId 'br.com.rafaelazzolini.fit'; minSdk 26; targetSdk 35; versionCode 114; versionName '0.4.2' }
  signingConfigs { personal { storeFile rootProject.file(signingPath); storePassword signingStorePassword; keyAlias signingAlias; keyPassword signingKeyPassword } }
  buildTypes { debug { if (hasPersonalKey) signingConfig signingConfigs.personal }; release { if (hasPersonalKey) signingConfig signingConfigs.personal; minifyEnabled false } }
  compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
